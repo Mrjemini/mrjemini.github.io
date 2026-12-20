@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mrjemini.github.io/sitemap.xml
+Sitemap: https://mrjemini.github.io/jemini.github.io/sitemap.xml
